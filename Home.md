@@ -11,7 +11,7 @@ Place Holder and welcome message
 ## Neural Network Keynotes and Aspects
 ## TensorFlow Notes
 # Scope and Objectives
-# Code Aspects and Keyotes
+# Code Aspects and Keynotes
 # Related Docs
 # Numeric Notes in Processing
 
