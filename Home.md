@@ -7,7 +7,7 @@ Place Holder and welcome mesage
 ## Image Processing 
 ## Image Capitulation
 ## AI Keynotes and Aspects
-## Deep learning Keynotes and Aspects 
+## Deep Learning Keynotes and Aspects 
 ## Neural Network Keynotes and Aspects
 ## TensorFlow Notes
 # Scope and Objectives
