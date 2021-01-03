@@ -1,4 +1,4 @@
-Place Holder and welcome mesage 
+Place Holder and welcome message 
 # Overview
 # Sectional Breakdown
 ## Hardware Implementation
