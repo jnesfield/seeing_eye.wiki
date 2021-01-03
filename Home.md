@@ -1,6 +1,6 @@
 Place Holder and welcome message 
 # Overview
-The seeing eye project is a combiation of arm based hardware and AI to create an effortless,  effective sight option. The seeing eye provides object detection and text relay to provide options. The system itself it english oriented and will provide an alternitive where there hasnt been before 
+The seeing eye project is a combiation of arm based hardware and AI to create an effortless,  effective sight option. The seeing eye provides object detection and text relay to provide options. The system itself it english oriented and will provide an alternitive where there hasnt been before. 
 # Sectional Breakdown
 ## Hardware Implementation
 ## Setup Notes
