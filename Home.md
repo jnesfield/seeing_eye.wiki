@@ -1,7 +1,7 @@
 Place Holder and welcome mesage 
 # Overview
 # Sectional Breakdown
-## Hardware implementation
+## Hardware Implementation
 ## Setup Notes
 ## Say no to docker yml for builds
 ## Image Processing 
