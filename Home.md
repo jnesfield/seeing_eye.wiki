@@ -4,7 +4,6 @@ The seeing eye project is a combiation of arm based hardware and AI to create an
 # Sectional Breakdown
 ## Hardware Implementation
 ## Setup Notes
-## Say no to docker yml for builds
 ## Image Processing 
 ## Image Capitulation
 ## AI Keynotes and Aspects
